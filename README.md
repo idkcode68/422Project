@@ -46,12 +46,15 @@ Unsupervised Learning
 
 Model Performance
 
-  Model Accuracy Precision Recall F1-Score CV Score          
-  KNN                  0.903       0.89        0.91       0.90       0.903 ± 0.009      
-  Decision Tree        0.938       0.94        0.93       0.94       0.938 ± 0.017      
-  Logistic Reg.        0.899       0.90        0.89       0.90       0.899 ± 0.015      
-  Naïve Bayes          0.895       0.88        0.90       0.89       0.895 ± 0.007      
-  Neural Network   0.946    0.95     0.94     0.95     0.949 ± 0.011  
+
+| Model            | Accuracy | Precision | Recall | F1-Score | CV Score |
+|------------------|----------|-----------|--------|----------|-----------|
+| KNN              | 0.903    | 0.89      | 0.91   | 0.90     | 0.903 ± 0.009 |
+| Decision Tree    | 0.938    | 0.94      | 0.93   | 0.94     | 0.938 ± 0.017 |
+| Logistic Reg.    | 0.899    | 0.90      | 0.89   | 0.90     | 0.899 ± 0.015 |
+| Naïve Bayes      | 0.895    | 0.88      | 0.90   | 0.89     | 0.895 ± 0.007 |
+| Neural Network   | 0.946    | 0.95      | 0.94   | 0.95     | 0.949 ± 0.011 |
+
 
 Accuracy, precision, recall, and cross-validation consistency had the best scores with the Neural Network.
 
